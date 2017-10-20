@@ -4,7 +4,7 @@
 
 _This may help to fix the first o. ;) [SCNR]_
 
-This project was an [entry](https://www.hackster.io/3magku/sc-smart-cup-coaster-f126f0) to the ["ESP8266 IoT Contest - Simplify the Connected World"](https://www.hackster.io/contests/ESP8266) on [project](https://www.hackster.io/3magku/sc-smart-cup-coaster-f126f0)
+This project was an [entry](https://www.hackster.io/3magku/sc-smart-cup-coaster-f126f0) to the ["ESP8266 IoT Contest - Simplify the Connected World"](https://www.hackster.io/contests/ESP8266) at [hackster.io](https://www.hackster.io/).
 
 ## The Forgotten Cup Of Coffee
 You make yourself a nice hot cup of coffee, you take it with you to your desk, but since it is too hot to drink it immediately, you leave it there and continue with your work - next time you remember it, the coffee is already cold.
@@ -62,4 +62,4 @@ A more detailed BOM: [here](https://www.hackster.io/3magku/sc-smart-cup-coaster-
 
 ## More Information
 
-For more information see the [project page](https://www.hackster.io/3magku/sc-smart-cup-coaster-f126f0) on hackster.io!
+For more information see the [project page](https://www.hackster.io/3magku/sc-smart-cup-coaster-f126f0) at hackster.io!
