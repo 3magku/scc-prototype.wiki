@@ -58,7 +58,7 @@ A more detailed BOM: [here](https://www.hackster.io/3magku/sc-smart-cup-coaster-
 * For notifications a trigger can be defined on the Cayenne dashboard monitoring the difference temperature and running if its value drops below zero (<0 !).
 * Sensor readings (die temperature and object temperature) are also provided via a simple web service as JSON data - accessible via the URL http://scc.local/json when the device is connected to a WiFi network.
 
-![SCC prototype](https://hackster.imgix.net/uploads/attachments/339902/sc2_-_prototype_3_7jXxrjiBUa.png)
+![SCC prototype](https://hackster.imgix.net/uploads/attachments/339902/sc2_-_prototype_3_7jXxrjiBUa.png?auto=compress%2Cformat&w=680&h=510&fit=max)
 
 ## More Information
 
